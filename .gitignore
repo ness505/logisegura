@@ -1,0 +1,7 @@
+*.key
+*.pem
+*.ova
+*.vdi
+*.vmdk
+*.7z
+.env

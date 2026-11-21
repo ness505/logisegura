@@ -1,0 +1,17 @@
+# LogiSegura
+Arquitectura de red y ciberdefensa para una empresa de logística distribuida.
+Proyecto final de Seguridad e Integridad de Sistemas (UAA).
+
+## Integrantes
+- Calderón Amezcua Olga Daniela
+- Campos Aguayo Evelyn Vanessa
+- Castillo Morales Yaretzi
+- Moreno Juárez Dafneé Alejandra
+- Rodríguez Rodríguez María Fernanda
+
+## Reglas del repo
+- Cada persona sube solo a su carpeta.
+- Hacer `git pull` antes de `git push`.
+- Capturas nombradas `P1-01-descripcion.png` en `evidencias/`.
+- Certificados: solo los públicos, con extensión `.crt`. Las llaves privadas nunca se suben.
+- Enlace a las OVA del laboratorio: (pendiente)
