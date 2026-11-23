@@ -67,4 +67,4 @@ Cada VM tiene: `base-limpia`, `software-instalado` y `red-configurada`. Para vol
 - Instalado, sin configurar: nginx (srv-dmz), MariaDB y Suricata (srv-interno), strongSwan (fw-central y sucursal), cliente MariaDB (pc-oficina).
 
 ## Respaldo
-OVA de las VMs: (enlace pendiente)
+OVA de las VMs: https://drive.google.com/drive/folders/1kSCiVWfdiUEbTtJi3XXJrYLcG2bqKjm3?usp=drive_link

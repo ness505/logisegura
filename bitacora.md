@@ -12,4 +12,5 @@
 | 2026-11-21 | Persona 1 | Configuración de IPs fijas con netplan y cambio a las redes definitivas (`internet`, `dmz`, `interna`, `oficinas`, `almacen`); activación de `ip_forward` en fw-central | - |
 | 2026-11-21 | Persona 1 | Pruebas de conectividad: ping entre zonas y a internet desde fw-central, acceso a nginx por HTTP (200 OK), ping a la sucursal. Todas correctas. Snapshot `red-configurada` | - |
 | 2026-11-21 | Persona 1 | Se agregó `pc-oficina` (10.10.10.10) en la red `oficinas` con cliente MariaDB, para probar las ACLs. Ping a fw-central, srv-dmz y srv-interno correctos | - |
+| 2026-11-23 | Persona 1 | Se exportaron las 5 VMs en formato OVA y se subieron a la nube como respaldo del laboratorio | - |
 

@@ -14,4 +14,4 @@ Proyecto final de Seguridad e Integridad de Sistemas (UAA).
 - Hacer `git pull` antes de `git push`.
 - Capturas nombradas `P1-01-descripcion.png` en `evidencias/`.
 - Certificados: solo los públicos, con extensión `.crt`. Las llaves privadas nunca se suben.
-- Enlace a las OVA del laboratorio: (pendiente)
+- Enlace a las OVA del laboratorio: https://drive.google.com/drive/folders/1kSCiVWfdiUEbTtJi3XXJrYLcG2bqKjm3?usp=drive_link
