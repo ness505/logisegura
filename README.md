@@ -15,3 +15,6 @@ Proyecto final de Seguridad e Integridad de Sistemas (UAA).
 - Capturas nombradas `P1-01-descripcion.png` en `evidencias/`.
 - Certificados: solo los públicos, con extensión `.crt`. Las llaves privadas nunca se suben.
 - Enlace a las OVA del laboratorio: https://drive.google.com/drive/folders/1kSCiVWfdiUEbTtJi3XXJrYLcG2bqKjm3?usp=drive_link
+
+## Documentación
+- [PROYECTO_FINAL_CIBERSEGURIDAD.docx](https://eduuaa-my.sharepoint.com/:w:/g/personal/al348631_edu_uaa_mx/IQDXnawO04RPQLRpHPxiHdDiAeJb7fKe43ejplotAtyG3eQ?e=MoDJOV): documentación del proyecto en un archivo de Word, con acceso para las personas de la UAA (el equipo).
