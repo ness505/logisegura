@@ -15,3 +15,8 @@
 | 2026-11-23 | Persona 1 | Se exportaron las 5 VMs en formato OVA y se subieron a la nube como respaldo del laboratorio | - |
 | 2026-11-23 | Persona 1 | Kali Linux. **Problema:** la imagen prefabricada no arrancó (`grub rescue`). **Solución:** instalación desde el ISO (Xfce y herramientas top10), IP 10.0.2.50 en la Red NAT `internet`. Pruebas de ping correctas | [P1-15](evidencias/P1-15-kali-ping.jpeg) |
 
+| 2026-12-03 | Persona 4 | Se creó la Autoridad Certificadora raíz propia (LogiSegura-Root-CA, RSA 4096 bits, SHA-256) y se emitió el certificado público para srv-dmz (RSA 2048 bits) con extensiones SAN (srv-dmz.logisegura.local, www.logisegura.local, srv-dmz e IP 10.10.1.10). |
+| 2026-12-03 | Persona 4 | Se configuró HTTPS en nginx (10.10.1.10:443) forzando exclusivamente TLSv1.3 (TLS_AES_256_GCM_SHA384), redirección 301 desde HTTP (80) y cabeceras HSTS, X-Content-Type-Options y X-Frame-Options. Validado con 
+ginx -t, openssl s_client (Verify return code: 0) y curl --cacert (200 OK). Se avisó a Persona 2. |
+| 2026-12-03 | Persona 4 | Se configuró SFTP seguro en srv-dmz con usuario dedicado sftp-logi (/usr/sbin/nologin), jaula chroot en /var/sftp/logisegura (ForceCommand internal-sftp) y autenticación exclusiva por llave pública Ed25519 desde pc-oficina (10.10.10.10). |
+| 2026-12-03 | Persona 4 | Se generaron llaves SSH Ed25519, se distribuyeron en las 5 VMs (w-central, srv-dmz, srv-interno, pc-oficina y sucursal) y se deshabilitó PasswordAuthentication no en /etc/ssh/sshd_config.d/99-logisegura.conf tras validar acceso por llave y sintaxis con sshd -t. Se avisó a Persona 3. |
