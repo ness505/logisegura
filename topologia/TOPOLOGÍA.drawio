@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Topologia" id="logisegura-topologia">
-    <mxGraphModel dx="1878" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1816" dy="816" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -19,7 +19,7 @@
         <mxCell id="kali" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" value="&lt;b&gt;kali&lt;/b&gt;&lt;br&gt;10.0.2.50&lt;br&gt;Atacante (solo en el pentest)" vertex="1">
           <mxGeometry height="80" width="190" x="60" y="70" as="geometry" />
         </mxCell>
-        <mxCell id="fw" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="&lt;b&gt;fw-central&lt;/b&gt;&lt;br&gt;Firewall / router / extremo VPN&lt;br&gt;WAN 10.0.2.10" vertex="1">
+        <mxCell id="fw" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="&lt;b&gt;fw-central&lt;/b&gt;&lt;br&gt;Firewall / router / extremo VPN&lt;br&gt;IDS Suricata&lt;br&gt;WAN 10.0.2.10" vertex="1">
           <mxGeometry height="110" width="250" x="300" y="260" as="geometry" />
         </mxCell>
         <mxCell id="suc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" value="&lt;b&gt;sucursal&lt;/b&gt;&lt;br&gt;Almacén remoto / extremo VPN&lt;br&gt;WAN 10.0.2.20" vertex="1">
@@ -40,7 +40,7 @@
         <mxCell id="srv_dmz" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;" value="&lt;b&gt;srv-dmz&lt;/b&gt;&lt;br&gt;10.10.1.10&lt;br&gt;nginx (HTTPS) / SFTP" vertex="1">
           <mxGeometry height="100" width="160" x="85" y="540" as="geometry" />
         </mxCell>
-        <mxCell id="srv_int" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;" value="&lt;b&gt;srv-interno&lt;/b&gt;&lt;br&gt;10.10.20.10&lt;br&gt;MariaDB / syslog / Suricata" vertex="1">
+        <mxCell id="srv_int" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;" value="&lt;b&gt;srv-interno&lt;/b&gt;&lt;br&gt;10.10.20.10&lt;br&gt;MariaDB / syslog" vertex="1">
           <mxGeometry height="100" width="160" x="305" y="540" as="geometry" />
         </mxCell>
         <mxCell id="pc_ofi" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=12;" value="&lt;b&gt;pc-oficina&lt;/b&gt;&lt;br&gt;10.10.10.10&lt;br&gt;Estación administrativa" vertex="1">
