@@ -1,0 +1,5 @@
+alert icmp any any -> any any (msg:"LOGISEGURA Ping detectado"; itype:8; sid:1000001; rev:1;)
+alert tcp any any -> any any (msg:"LOGISEGURA Posible escaneo de puertos"; flags:S,12; threshold:type both, track by_src, count 20, seconds 10; sid:1000002; rev:1;)
+alert tcp any any -> any 22 (msg:"LOGISEGURA Posible fuerza bruta SSH"; flags:S,12; threshold:type both, track by_src, count 5, seconds 60; sid:1000003; rev:1;)
+alert tcp !10.10.10.10 any -> 10.10.20.10 3306 (msg:"LOGISEGURA Acceso no autorizado a BD"; flags:S,12; sid:1000004; rev:1;)
+alert tcp any any -> any [21,23] (msg:"LOGISEGURA Intento FTP o Telnet"; flags:S,12; sid:1000005; rev:1;)
